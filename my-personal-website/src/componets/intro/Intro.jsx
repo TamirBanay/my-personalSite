@@ -41,6 +41,12 @@ function Intro() {
             <div className="intro-mail" onClick={moveToMail}>
               Email: <span className="name-color">banay9329@gmail.com</span>{" "}
             </div>
+            <div className="intro-mail">
+              Phone:{" "}
+              <a href="tel:+972525908415" className="name-color">
+                052-590-8415
+              </a>
+            </div>
           </div>
 
           <div className="buttons">

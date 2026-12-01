@@ -50,6 +50,15 @@ function MyProjects() {
   };
   const projects = [
     {
+      title: "Alarm System",
+      description:
+        "The Home Alert System features an ESP32-WROOM-DA module microcontroller and LED strip for visual emergency alerts, designed for the deaf community. It offers easy setup, web-based city customization, and improved safety.",
+      technology: "Arduino, ESP32-WROOM-DA module, C++.",
+      img: alermSystemImg,
+      onClick: moveToAlermSystem,
+      isMobile: false,
+    },
+    {
       title: "PayWise Digital Wallet",
       description:
         "Centralized digital wallet for refunds, vouchers, and discounts. Powered by React and Django, redefining financial management. Your feedback and contributions are valued.",
@@ -90,15 +99,6 @@ function MyProjects() {
       onDemo: moviesAppDemo,
       isMobile: false,
       isResponsive: true,
-    },
-    {
-      title: "Alarm System",
-      description:
-        "The Home Alert System features an ESP32-WROOM-DA module microcontroller and LED strip for visual emergency alerts, designed for the deaf community. It offers easy setup, web-based city customization, and improved safety.",
-      technology: "Arduino, ESP32-WROOM-DA module, C++.",
-      img: alermSystemImg,
-      onClick: moveToAlermSystem,
-      isMobile: false,
     },
   ];
 
