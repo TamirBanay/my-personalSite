@@ -3,11 +3,8 @@ import "./MyProjects.css";
 import myMovieAppImg from "./projectImg/myMovieAppImg.png";
 import alermSystemImg from "./projectImg/alermSystemImg.png";
 import chatMe from "./projectImg/chatMe.png";
-import DataBaseImg from "./projectImg/DataBaseImg.png";
 import PayWiseImg from "./projectImg/PayWiseImg.png";
 import TodoListImg from "./projectImg/TodoListImg.png";
-import WeatherAppImg from "./projectImg/WeatherAppImg.png";
-import AppleCalculator from "./projectImg/appleCalculator.png";
 import RemoveRedEyeIcon from "@mui/icons-material/RemoveRedEye";
 import { useRecoilState } from "recoil";
 import { _screenSize } from "../../services/atom";
@@ -30,30 +27,14 @@ function MyProjects() {
     window.location.href =
       "https://github.com/TamirBanay/PayWise-Digital-Wallet";
   };
-  const moveToDatabaseSystemTask = () => {
-    window.location.href = "https://github.com/TamirBanay/Database-System-task";
-  };
   const moveToAlermSystem = () => {
     window.location.href = "https://github.com/TamirBanay/Alerm-System";
   };
   const moveToTodoList = () => {
     window.location.href = "https://github.com/TamirBanay/to-do-list";
   };
-  const moveToWeatherApp = () => {
-    window.location.href =
-      "https://github.com/TamirBanay/weather-app/tree/main";
-  };
-  const moveToAppleCalculator = () => {
-    window.location.href = "https://github.com/TamirBanay/Apple-Calculator";
-  };
   const moveToChatProject = () => {
     window.location.href = "https://github.com/TamirBanay/Chat-project";
-  };
-  const moveToAppleCalculatorDemo = () => {
-    window.location.href = " https://tamirbanay.github.io/Apple-Calculator/";
-  };
-  const moveToWeatherAppDemo = () => {
-    window.location.href = "https://tamirbanay.github.io/weather-app/#/";
   };
   const moviesAppDemo = () => {
     window.location.href =
@@ -111,41 +92,12 @@ function MyProjects() {
       isResponsive: true,
     },
     {
-      title: "Apple Calculator",
-      description:
-        "This project is a sleek and user-friendly clone of the Apple Calculator, created to practice and enhance CSS skills. It replicates the classic design and functionality using React with TypeScript for basic arithmetic operations.",
-      technology: "React, Type Script.  (Mobile App).",
-      img: AppleCalculator,
-      onClick: moveToAppleCalculator,
-      onDemo: moveToAppleCalculatorDemo,
-      isMobile: true,
-    },
-    {
-      title: "Weather App ",
-      description:
-        "WeatherApp is a personal project designed to demonstrate skills in building React applications and interacting with external APIs. This application allows users to search for and display weather forecasts for different cities.",
-      technology: "React, Weather API. (Mobile App).",
-      img: WeatherAppImg,
-      onClick: moveToWeatherApp,
-      onDemo: moveToWeatherAppDemo,
-      isMobile: true,
-    },
-    {
       title: "Alarm System",
       description:
         "The Home Alert System features an ESP32-WROOM-DA module microcontroller and LED strip for visual emergency alerts, designed for the deaf community. It offers easy setup, web-based city customization, and improved safety.",
       technology: "Arduino, ESP32-WROOM-DA module, C++.",
       img: alermSystemImg,
       onClick: moveToAlermSystem,
-      isMobile: false,
-    },
-    {
-      title: "Database System",
-      description:
-        "This project integrates Java and MySQL with the Sakila Database, featuring built-in SQL credentials, efficient connectors, andreal-time database interaction.",
-      technology: "Java, MySQL.",
-      img: DataBaseImg,
-      onClick: moveToDatabaseSystemTask,
       isMobile: false,
     },
   ];
