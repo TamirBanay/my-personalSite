@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/my-personalSite/static/css/main.b3ecc656.css",
-    "main.js": "/my-personalSite/static/js/main.4f310294.js",
+    "main.css": "/my-personalSite/static/css/main.53029b4b.css",
+    "main.js": "/my-personalSite/static/js/main.f4515cf5.js",
     "static/js/787.295f8b1d.chunk.js": "/my-personalSite/static/js/787.295f8b1d.chunk.js",
     "static/media/chatMe.png": "/my-personalSite/static/media/chatMe.cc05ac1a901c92df4782.png",
     "static/media/newImg.png": "/my-personalSite/static/media/newImg.2619152c4805071502f3.png",
@@ -14,12 +14,12 @@
     "static/media/TodoListImg.png": "/my-personalSite/static/media/TodoListImg.aedf24cfbf18141ca7c1.png",
     "static/media/fronendImg.png": "/my-personalSite/static/media/fronendImg.36a5e8bf59a4c0f009dc.png",
     "index.html": "/my-personalSite/index.html",
-    "main.b3ecc656.css.map": "/my-personalSite/static/css/main.b3ecc656.css.map",
-    "main.4f310294.js.map": "/my-personalSite/static/js/main.4f310294.js.map",
+    "main.53029b4b.css.map": "/my-personalSite/static/css/main.53029b4b.css.map",
+    "main.f4515cf5.js.map": "/my-personalSite/static/js/main.f4515cf5.js.map",
     "787.295f8b1d.chunk.js.map": "/my-personalSite/static/js/787.295f8b1d.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.b3ecc656.css",
-    "static/js/main.4f310294.js"
+    "static/css/main.53029b4b.css",
+    "static/js/main.f4515cf5.js"
   ]
 }
