@@ -13,38 +13,36 @@ function MySkills() {
 
       <div className="boxs">
         <div className="mySkills-boxs">
-          <img className="mySkills-img" src={backendImg} />
-          <div className="mySkills-title">FrontEnd</div>
-          <div className="mySkills-list">
-            <li>REACT</li>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>RECOIL</li>
-            <li>MUI</li>
-            <li>BOOTSTRAP</li>
-          </div>
-        </div>
-        <div className="mySkills-boxs">
           <img className="mySkills-img" src={frontendImg} />
           <div className="mySkills-title">BackEnd</div>
           <div className="mySkills-list">
-            <li>DJANGO&REST</li>
-            <li>NODE JS</li>
-            <li>EXPRESS</li>
-            <li>MySQL</li>
-            <li>MONGO DB</li>
-            <li>DOCKER</li>
+            <li>C# / .NET</li>
+            <li>TYPESCRIPT</li>
+            <li>REST & MICROSERVICES</li>
+            <li>KAFKA / RABBITMQ</li>
+            <li>REDIS</li>
+            <li>POSTGRESQL / MONGODB / CLICKHOUSE</li>
+          </div>
+        </div>
+        <div className="mySkills-boxs">
+          <img className="mySkills-img" src={backendImg} />
+          <div className="mySkills-title">FrontEnd</div>
+          <div className="mySkills-list">
+            <li>ANGULAR</li>
+            <li>REACT</li>
+            <li>SIGNALR</li>
+            <li>HTML / CSS</li>
           </div>
         </div>
         <div className="mySkills-boxs">
           <img className="mySkills-img" src={programingImg} />
-          <div className="mySkills-title">Programing Language</div>
+          <div className="mySkills-title">Cloud & Tools</div>
           <div className="mySkills-list">
-            <li>PYTHON</li>
-            <li>JAVA</li>
-            <li>JAVA SCRIPT</li>
-            <li>C / C++</li>
-            <li>ASSEMBLY</li>
+            <li>GCP</li>
+            <li>KUBERNETES / HELM</li>
+            <li>CI/CD</li>
+            <li>DATADOG</li>
+            <li>CURSOR / COPILOT / CLAUDE</li>
           </div>
         </div>
       </div>

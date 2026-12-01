@@ -3,7 +3,7 @@ import myImg from "../../images/newImg.png";
 import myImgMobile from "../../images/newImgMobile.png";
 import "./Intro.css";
 import { useEffect } from "react";
-import myCV from "./Tamir-Banay-FS&Front-end.pdf";
+import myCV from "./Tamir_Banay_CV.pdf";
 
 import { useRecoilState } from "recoil";
 import { _screenSize } from "../../services/atom";
@@ -29,15 +29,15 @@ function Intro() {
   return (
     <div className="main-intro">
       <div className="text-left">
-        <div className="titels">Full Stack / FrontEnd / BackEnd Developer</div>
+        <div className="titels">Backend-Oriented Full-Stack Developer</div>
         <div className="all-text">
           <div className="first-text">
             Hello, my name is <span className="name-color">Tamir Banay</span>
           </div>
           <div className="about-intro">
-            I'm Tamir Banay, a Full Stack / BackEnd / FrontEnd Developer with a
-            passion for coding and innovation, eager to grow as a junior
-            developer in a dynamic environment.
+            Backend-oriented Full-Stack Developer at LSports, building
+            real-time, event-driven systems in C#/.NET and TypeScript, with
+            Kafka, microservices and GCP/Kubernetes.
             <div className="intro-mail" onClick={moveToMail}>
               Email: <span className="name-color">banay9329@gmail.com</span>{" "}
             </div>

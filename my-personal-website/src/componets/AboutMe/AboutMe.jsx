@@ -1,6 +1,6 @@
 import React from "react";
 import "./AboutMe.css";
-import myCV from "../intro/Tamir-Banay-FS&Front-end.pdf";
+import myCV from "../intro/Tamir_Banay_CV.pdf";
 import myimgBlue from "../../images/myimgBlue.png";
 function AboutMe() {
   return (
@@ -11,14 +11,16 @@ function AboutMe() {
           About <span className="name-color">Me</span>
         </div>
         <div className="aboutMe-text-description">
-          I'm Tamir Banay, a Full Stack / BackEnd / FrontEnd Developer with a
-          passion for coding and innovation, eager to grow as a junior developer
-          in a dynamic environment.
+          I'm a backend-oriented Full-Stack Developer with 2+ years at LSports,
+          a global provider of real-time sports data. I own features end to end:
+          event-driven microservices on Kafka and RabbitMQ, REST APIs, query
+          optimization, GCP/Kubernetes deployments, and real-time Angular/React
+          UI over SignalR.
         </div>
         <div className="aboutMe-text-description-sec">
-          With a computer science degree and full-stack expertise, I'm seeking a
-          role where I can grow and innovate alongside a forward-thinking team.
-          Connect with me for dedication to tech and teamwork.
+          I cut latency on core APIs by up to 82%, led our Webhook Dispatcher
+          service, and use AI tooling (Cursor, MCP-based workflows) daily to
+          ship faster. B.Sc. in Computer Science from Sapir Academic College.
         </div>
         <div className="button-cv-aboutme">
           <a href={myCV} download="Tamir Banay CV.pdf">

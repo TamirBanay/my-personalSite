@@ -114,7 +114,7 @@ function ContactMe() {
             onClick={moveToMail}
           />
         </div>
-        <div className="Copyright">Tamir Banay 2024</div>
+        <div className="Copyright">Tamir Banay 2026</div>
       </div>
     </div>
   );
