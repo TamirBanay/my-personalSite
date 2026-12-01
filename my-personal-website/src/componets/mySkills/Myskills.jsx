@@ -26,12 +26,13 @@ function MySkills() {
         </div>
         <div className="mySkills-boxs">
           <img className="mySkills-img" src={backendImg} />
-          <div className="mySkills-title">FrontEnd</div>
+          <div className="mySkills-title">AI Tools</div>
           <div className="mySkills-list">
-            <li>ANGULAR</li>
-            <li>REACT</li>
-            <li>SIGNALR</li>
-            <li>HTML / CSS</li>
+            <li>CURSOR</li>
+            <li>CLAUDE</li>
+            <li>GITHUB COPILOT</li>
+            <li>CHATGPT / GEMINI</li>
+            <li>MCP WORKFLOWS</li>
           </div>
         </div>
         <div className="mySkills-boxs">
@@ -42,7 +43,6 @@ function MySkills() {
             <li>KUBERNETES / HELM</li>
             <li>CI/CD</li>
             <li>DATADOG</li>
-            <li>CURSOR / COPILOT / CLAUDE</li>
           </div>
         </div>
       </div>
