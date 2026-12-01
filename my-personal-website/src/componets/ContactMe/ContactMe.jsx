@@ -11,6 +11,43 @@ function ContactMe() {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [message, setMessage] = useState("");
+  const [status, setStatus] = useState("idle");
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    if (!name.trim() || !email.trim() || !message.trim()) {
+      setStatus("missing");
+      return;
+    }
+    setStatus("sending");
+    try {
+      const res = await fetch("https://formsubmit.co/ajax/banay9329@gmail.com", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          name,
+          email,
+          message,
+          _subject: "New message from your personal website",
+          _template: "table",
+        }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (res.ok && String(data.success) !== "false") {
+        setStatus("sent");
+        setName("");
+        setEmail("");
+        setMessage("");
+      } else {
+        setStatus("error");
+      }
+    } catch (err) {
+      setStatus("error");
+    }
+  };
   const [currentGitHubIcon, setCurrentGitHubIcon] = useState(gitHubIcon);
   const [currentMailIcon, setCurrentMailIcon] = useState(mailIcon);
   const [currentLinkedinIcon, setCurrentIcon] = useState(LinkedinIcon);
@@ -52,11 +89,7 @@ function ContactMe() {
       <div className="ContactMe-title">
         Contact <span className="name-color"> Me</span>
       </div>
-      <form
-        className="form"
-        action="https://formsubmit.co/ca11eae95733bae16ac1dc99f7d125f7 "
-        method="POST"
-      >
+      <form className="form" onSubmit={handleSubmit}>
         <div className="ContactMe-inputs">
           <label>
             Name
@@ -86,9 +119,28 @@ function ContactMe() {
             />
           </label>
         </div>
-        <button className="send-button" type="submit">
-          Send
+        <button
+          className="send-button"
+          type="submit"
+          disabled={status === "sending"}
+        >
+          {status === "sending" ? "Sending..." : "Send"}
         </button>
+        {status === "sent" && (
+          <div className="form-status form-status-ok">
+            Thanks! Your message was sent.
+          </div>
+        )}
+        {status === "missing" && (
+          <div className="form-status form-status-error">
+            Please fill in your name, email and message.
+          </div>
+        )}
+        {status === "error" && (
+          <div className="form-status form-status-error">
+            Something went wrong. Please email me at banay9329@gmail.com.
+          </div>
+        )}
       </form>
       <div className="iconsAndCopyright">
         <div className="icons">
