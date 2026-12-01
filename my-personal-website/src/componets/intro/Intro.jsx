@@ -29,7 +29,7 @@ function Intro() {
   return (
     <div className="main-intro">
       <div className="text-left">
-        <div className="titels">Backend-Oriented Full-Stack Developer</div>
+        <div className="titels">Full-Stack Developer (Backend-Oriented)</div>
         <div className="all-text">
           <div className="first-text">
             Hello, my name is <span className="name-color">Tamir Banay</span>
