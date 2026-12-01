@@ -1,6 +1,7 @@
 import "./App.css";
 import Navbar from "./componets/navbar/Navbar";
 import Intro from "./componets/intro/Intro";
+import Experience from "./componets/Experience/Experience";
 import MyProjects from "./componets/myProjects/MyProjectss";
 import AboutMe from "./componets/AboutMe/AboutMe";
 import ContactMe from "./componets/ContactMe/ContactMe";
@@ -57,6 +58,7 @@ function App() {
       <div className={menuIsOpen ? "hidden-background" : ""}>
         <Navbar />
         <Intro />
+        <Experience />
         <MyProjects />
         <AboutMe />
         <Myskills />

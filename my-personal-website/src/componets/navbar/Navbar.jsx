@@ -56,6 +56,11 @@ function Navbar() {
         {screenSize > 480 ? (
           <div className={hasScrolled ? "routers-scrolled" : "routers"}>
             <li>
+              <Link to="main-experience" smooth={true} duration={500}>
+                Experience
+              </Link>
+            </li>
+            <li>
               <Link to="main-projects" smooth={true} duration={500}>
                 Projects
               </Link>

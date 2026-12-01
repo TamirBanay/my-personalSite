@@ -64,6 +64,9 @@ function Menu() {
               <li onClick={() => handleCloseMenuAndScroll("main-intro")}>
                 Home
               </li>
+              <li onClick={() => handleCloseMenuAndScroll("main-experience")}>
+                Experience
+              </li>
               <li onClick={() => handleCloseMenuAndScroll("main-projects")}>
                 My Projects
               </li>
