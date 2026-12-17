@@ -5,6 +5,7 @@ import alermSystemImg from "./projectImg/alermSystemImg.png";
 import chatMe from "./projectImg/chatMe.png";
 import PayWiseImg from "./projectImg/PayWiseImg.png";
 import TodoListImg from "./projectImg/TodoListImg.png";
+import chaseGameImg from "./projectImg/chaseGameImg.jpg";
 import RemoveRedEyeIcon from "@mui/icons-material/RemoveRedEye";
 import { useRecoilState } from "recoil";
 import { _screenSize } from "../../services/atom";
@@ -33,6 +34,9 @@ function MyProjects() {
   const moveToTodoList = () => {
     window.location.href = "https://github.com/TamirBanay/to-do-list";
   };
+  const moveToChase = () => {
+    window.location.href = "https://github.com/TamirBanay/chase-unity";
+  };
   const moveToChatProject = () => {
     window.location.href = "https://github.com/TamirBanay/Chat-project";
   };
@@ -56,6 +60,15 @@ function MyProjects() {
       technology: "Arduino, ESP32-WROOM-DA module, C++.",
       img: alermSystemImg,
       onClick: moveToAlermSystem,
+      isMobile: false,
+    },
+    {
+      title: "Chase: Cop Escape",
+      description:
+        "A car-chase game for phones: drive through an endless city, dodge the police and make them crash into each other. Built in Unity entirely from code, with a garage, car upgrades, power-ups and daily missions. Coming soon to Google Play.",
+      technology: "Unity 6, C#, Android & iOS, Google AdMob.",
+      img: chaseGameImg,
+      onClick: moveToChase,
       isMobile: false,
     },
     {
