@@ -1,13 +1,14 @@
 {
   "files": {
     "main.css": "/my-personalSite/static/css/main.53029b4b.css",
-    "main.js": "/my-personalSite/static/js/main.f4515cf5.js",
+    "main.js": "/my-personalSite/static/js/main.d8e25f58.js",
     "static/js/787.295f8b1d.chunk.js": "/my-personalSite/static/js/787.295f8b1d.chunk.js",
     "static/media/chatMe.png": "/my-personalSite/static/media/chatMe.cc05ac1a901c92df4782.png",
     "static/media/newImg.png": "/my-personalSite/static/media/newImg.2619152c4805071502f3.png",
     "static/media/myMovieAppImg.png": "/my-personalSite/static/media/myMovieAppImg.7ff2028c6e7f6c09a2b6.png",
     "static/media/newImgMobile.png": "/my-personalSite/static/media/newImgMobile.42e610414053c9147c43.png",
     "static/media/myimgBlue.png": "/my-personalSite/static/media/myimgBlue.fc3b91c57b3a9a77c2b4.png",
+    "static/media/chaseGameImg.jpg": "/my-personalSite/static/media/chaseGameImg.f7ab6307f4a6f06d6b0a.jpg",
     "static/media/PayWiseImg.png": "/my-personalSite/static/media/PayWiseImg.f90cd15abebdcc69e117.png",
     "static/media/alermSystemImg.png": "/my-personalSite/static/media/alermSystemImg.e69cba14eaf582d939e5.png",
     "static/media/Tamir_Banay_CV.pdf": "/my-personalSite/static/media/Tamir_Banay_CV.ca38be1c268321df5188.pdf",
@@ -15,11 +16,11 @@
     "static/media/fronendImg.png": "/my-personalSite/static/media/fronendImg.36a5e8bf59a4c0f009dc.png",
     "index.html": "/my-personalSite/index.html",
     "main.53029b4b.css.map": "/my-personalSite/static/css/main.53029b4b.css.map",
-    "main.f4515cf5.js.map": "/my-personalSite/static/js/main.f4515cf5.js.map",
+    "main.d8e25f58.js.map": "/my-personalSite/static/js/main.d8e25f58.js.map",
     "787.295f8b1d.chunk.js.map": "/my-personalSite/static/js/787.295f8b1d.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.53029b4b.css",
-    "static/js/main.f4515cf5.js"
+    "static/js/main.d8e25f58.js"
   ]
 }
